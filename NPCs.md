@@ -1,0 +1,1 @@
+These are the NPCs found in the village of Vos and surrounding areas:
