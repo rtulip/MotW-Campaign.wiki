@@ -1,0 +1,1 @@
+Here are the descriptions of the monsters that have been created thus far:
