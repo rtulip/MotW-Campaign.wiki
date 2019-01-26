@@ -8,3 +8,8 @@ These are the NPCs found in the village of Vos and surrounding areas:
 ## Minor Characters:
 1. [Gielle](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Gielle%20-%20Bar%20Lady) runs the tavern in town, the [Cellar Keg].
 2. [Valen](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Valen%20-%20Prison%20ass) is in the cell below the [temple] along with [Braccus]
+3. [Baraen](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Baraen%20-%20Dock%20Supplymaster) works at the dock supply room.
+4. [Er-Ei](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Er-Ei%20-%20Argonian%20NPC%20from%20the%20Bar) is a shy freed Argonian who is scared and not sure what to do without a master.
+5. [Norbis](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Norbis%20-%20Random%20Guard) is a [guard] who isn't very intimidating.
+6. [Orthyl](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Orthyl%20-%20Random%20Fisherman) is a fisherman who has run into the party briefly.
+7. [Vindskar](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Vindskar%20-%20Random%20Nord%20from%20Bar) is a nord who works down by the docks and is frequently found in the [Cellar Keg].
