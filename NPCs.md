@@ -13,3 +13,6 @@ These are the NPCs found in the village of Vos and surrounding areas:
 5. [Norbis](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Norbis%20-%20Random%20Guard) is a [guard] who isn't very intimidating.
 6. [Orthyl](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Orthyl%20-%20Random%20Fisherman) is a fisherman who has run into the party briefly.
 7. [Vindskar](https://github.com/rtulip/MotW-Campaign/blob/master/NPC/Vindskar%20-%20Random%20Nord%20from%20Bar) is a nord who works down by the docks and is frequently found in the [Cellar Keg].
+
+## Creating New Characters:
+Here is a good [Name Generator](https://insane0hflex.github.io/TesNameGenerator/) that uses real names from Morrowind and mixes them about so they sound real enough. Once you have a name, at the end of the session, create a .md document and add it to the wiki.
