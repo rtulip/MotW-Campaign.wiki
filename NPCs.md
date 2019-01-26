@@ -1,4 +1,5 @@
 These are the NPCs found in the village of Vos and surrounding areas:
+
 ** Major Characters:
 1. [Madres Arenim](/rtulip/MotW-Campaign/blob/master/NPC/Medres%20Arenim%20-%20Temple%20Leader) is the leader of the temple.
 2. [Sabine](/rtulip/MotW-Campaign/blob/master/NPC/Sabine%20-%20Temple%20Healer) is the head healer of the temple.
